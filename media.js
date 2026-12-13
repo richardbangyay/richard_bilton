@@ -13,6 +13,7 @@ window.PHOTOS = [
 ];
 
 window.VIDEOS = [
+  { src: "media/videos/richard-video-04.mp4", poster: "media/videos/richard-video-04-poster.jpg", title: "On stage, live duet" },
   { src: "media/videos/richard-video-01.mp4", poster: "media/videos/richard-video-01-poster.jpg", title: "Night out, singing along", vertical: true },
   { src: "media/videos/richard-video-02.mp4", poster: "media/videos/richard-video-02-poster.jpg", title: "Singing together at home", vertical: true },
   { src: "media/videos/richard-video-03.mp4", poster: "media/videos/richard-video-03-poster.jpg", title: "Duet at home", vertical: true }
